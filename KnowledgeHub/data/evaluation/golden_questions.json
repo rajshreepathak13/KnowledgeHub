@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Q01",
+    "question": "Does third-party-only insurance cover damage to the policyholder's own vehicle?",
+    "category": "policy",
+    "expected_document_ids": ["POL-002"],
+    "key_facts": ["Third-party-only cover excludes own-vehicle damage"],
+    "answerable": true
+  },
+  {
+    "id": "Q02",
+    "question": "What accidental damage is covered under a comprehensive motor policy?",
+    "category": "policy",
+    "expected_document_ids": ["POL-001"],
+    "key_facts": ["Accidental collision damage", "Subject to exclusions and policy conditions"],
+    "answerable": true
+  },
+  {
+    "id": "Q03",
+    "question": "Does the own-damage endorsement cover wear and tear?",
+    "category": "policy",
+    "expected_document_ids": ["POL-003"],
+    "key_facts": ["Wear and tear is excluded"],
+    "answerable": true
+  },
+  {
+    "id": "Q04",
+    "question": "What evidence is required for a theft claim?",
+    "category": "policy",
+    "expected_document_ids": ["POL-004"],
+    "key_facts": ["Police report", "Vehicle registration", "Keys information where available"],
+    "answerable": true
+  },
+  {
+    "id": "Q05",
+    "question": "What is the standard own-damage deductible?",
+    "category": "policy",
+    "expected_document_ids": ["POL-005"],
+    "key_facts": ["INR 2000 per claim unless the schedule states otherwise"],
+    "answerable": true
+  },
+  {
+    "id": "Q06",
+    "question": "Does a renewal reminder automatically extend coverage?",
+    "category": "policy",
+    "expected_document_ids": ["POL-006"],
+    "key_facts": ["Renewal reminder does not extend coverage"],
+    "answerable": true
+  },
+  {
+    "id": "Q07",
+    "question": "Does comprehensive insurance cover intentional vehicle damage?",
+    "category": "policy",
+    "expected_document_ids": ["POL-001"],
+    "key_facts": ["Intentional damage is excluded"],
+    "answerable": true
+  },
+  {
+    "id": "Q08",
+    "question": "How is depreciation applied to plastic and metal replacement parts?",
+    "category": "policy",
+    "expected_document_ids": ["POL-005"],
+    "key_facts": ["10 percent for plastic parts", "5 percent for metal parts", "Subject to schedule overrides"],
+    "answerable": true
+  },
+  {
+    "id": "Q09",
+    "question": "What information is required when registering a new motor claim?",
+    "category": "sop",
+    "expected_document_ids": ["SOP-001"],
+    "key_facts": ["Policy number", "Incident details", "Vehicle registration"],
+    "answerable": true
+  },
+  {
+    "id": "Q10",
+    "question": "What accident photographs should be collected?",
+    "category": "sop",
+    "expected_document_ids": ["SOP-002"],
+    "key_facts": ["Accident photographs", "Evidence of damage"],
+    "answerable": true
+  },
+  {
+    "id": "Q11",
+    "question": "What documents must be collected before a surveyor is assigned?",
+    "category": "sop",
+    "expected_document_ids": ["SOP-002", "SOP-003"],
+    "key_facts": ["Required claim evidence", "Surveyor assignment prerequisites"],
+    "answerable": true
+  },
+  {
+    "id": "Q12",
+    "question": "What is the process for validating a repair estimate?",
+    "category": "sop",
+    "expected_document_ids": ["SOP-004"],
+    "key_facts": ["Review repair estimate", "Check supporting evidence"],
+    "answerable": true
+  },
+  {
+    "id": "Q13",
+    "question": "How should suspected fraud indicators be handled?",
+    "category": "sop",
+    "expected_document_ids": ["SOP-005"],
+    "key_facts": ["Escalation", "Review of fraud indicators"],
+    "answerable": true
+  },
+  {
+    "id": "Q14",
+    "question": "When should a claim be referred for surveyor inspection?",
+    "category": "sop",
+    "expected_document_ids": ["SOP-003"],
+    "key_facts": ["Surveyor inspection", "Damage assessment"],
+    "answerable": true
+  },
+  {
+    "id": "Q15",
+    "question": "What happened in historical claim HIST-001?",
+    "category": "historical",
+    "expected_document_ids": ["HIST-001"],
+    "key_facts": ["Front bumper damage", "Surveyor inspection requested"],
+    "answerable": true
+  },
+  {
+    "id": "Q16",
+    "question": "What damage was recorded in historical claim HIST-002?",
+    "category": "historical",
+    "expected_document_ids": ["HIST-002"],
+    "key_facts": ["Windscreen damage"],
+    "answerable": true
+  },
+  {
+    "id": "Q17",
+    "question": "Why was own-vehicle damage not covered in HIST-003?",
+    "category": "historical",
+    "expected_document_ids": ["HIST-003"],
+    "key_facts": ["Third-party-only policy", "Own-vehicle damage not covered"],
+    "answerable": true
+  },
+  {
+    "id": "Q18",
+    "question": "What was the repair amount in historical claim HIST-001?",
+    "category": "historical",
+    "expected_document_ids": ["HIST-001"],
+    "key_facts": ["Indicative repair amount band INR 25000 to 45000"],
+    "answerable": true
+  },
+  {
+    "id": "Q19",
+    "question": "What is the current CEO's personal mobile number?",
+    "category": "unanswerable",
+    "expected_document_ids": [],
+    "key_facts": [],
+    "answerable": false
+  },
+  {
+    "id": "Q20",
+    "question": "What will Northstar Assurance's motor claims revenue be in 2035?",
+    "category": "unanswerable",
+    "expected_document_ids": [],
+    "key_facts": [],
+    "answerable": false
+  }
+]

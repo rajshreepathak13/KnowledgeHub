@@ -1,0 +1,30 @@
+from typing import TypedDict, Any
+
+
+class AgentState(TypedDict, total=False):
+
+    user_id: str
+
+    role: str
+
+    session_id: str
+
+    original_question: str
+
+    rewritten_query: str
+
+    selected_agent: str
+
+    applied_filters: dict
+
+    retrieved_documents: list[Any]
+
+    tool_results: list[dict]
+
+    answer: str
+
+    citations: list[str]
+
+    errors: list[str]
+
+    trace_id: str
